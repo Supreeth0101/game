@@ -1,0 +1,417 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #22243a;
+  background: #f7f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 40px 20px;
+  background:
+    radial-gradient(ellipse at 12% 18%, #f4eaff 0, transparent 34%),
+    radial-gradient(ellipse at 90% 82%, #e7f5ff 0, transparent 32%),
+    #f7f6fb;
+}
+
+.number-board {
+  width: min(100%, 760px);
+  padding: clamp(28px, 6vw, 58px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 24px 70px rgba(48, 42, 89, 0.1);
+  backdrop-filter: blur(12px);
+}
+
+.welcome-screen {
+  width: min(100%, 600px);
+  padding: clamp(36px, 7vw, 68px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 24px 70px rgba(48, 42, 89, 0.1);
+  text-align: center;
+  backdrop-filter: blur(12px);
+}
+
+.login-screen {
+  width: min(100%, 460px);
+  padding: clamp(30px, 6vw, 52px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.84);
+  box-shadow: 0 24px 70px rgba(48, 42, 89, 0.1);
+  backdrop-filter: blur(12px);
+}
+
+.login-screen h1 {
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+  font-size: clamp(2rem, 6vw, 2.6rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  text-align: center;
+}
+
+.login-screen > .eyebrow,
+.login-screen > .description {
+  text-align: center;
+}
+
+.login-form {
+  display: grid;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.login-form label {
+  margin-top: 6px;
+  color: #4e4b65;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dedbea;
+  border-radius: 13px;
+  background: #fff;
+  color: #22243a;
+  font: inherit;
+}
+
+.login-form input:focus-visible {
+  border-color: #8073dd;
+  outline: 3px solid rgba(128, 115, 221, 0.2);
+}
+
+.login-form .start-button {
+  width: 100%;
+  margin-top: 14px;
+}
+
+.login-note {
+  margin: 16px 0 0;
+  color: #89869a;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.login-note.error { color: #d34e61; }
+.login-note.success { color: #16836e; }
+
+.login-switch {
+  margin: 18px 0 0;
+  color: #77768b;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.login-switch button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #6557d7;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.account-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: #77768b;
+  font-size: 0.9rem;
+}
+
+.welcome-screen h1 {
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+}
+
+.start-button {
+  margin-top: 24px;
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 999px;
+  background: #6557d7;
+  color: white;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.activity-choices {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.math-choice {
+  background: #3284d3;
+}
+
+.math-board {
+  width: min(100%, 600px);
+  padding: clamp(28px, 6vw, 58px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 24px 70px rgba(48, 42, 89, 0.1);
+  text-align: center;
+  backdrop-filter: blur(12px);
+}
+
+.math-board h1 {
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: 900;
+}
+
+.math-card {
+  margin-top: 28px;
+  padding: 24px;
+  border-radius: 22px;
+  background: #f4f1ff;
+}
+
+.math-question {
+  margin: 0 0 20px;
+  color: #6557d7;
+  font-family: "Nunito", sans-serif;
+  font-size: clamp(2.5rem, 9vw, 4rem);
+  font-weight: 900;
+}
+
+#answer-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+#answer {
+  width: 120px;
+  padding: 12px;
+  border: 2px solid #d8d2fb;
+  border-radius: 14px;
+  background: white;
+  color: #22243a;
+  font: inherit;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+#answer:focus-visible {
+  outline: 3px solid #6557d7;
+  outline-offset: 2px;
+}
+
+.math-feedback {
+  min-height: 1.5em;
+  margin: 14px 0 0;
+  font-weight: 700;
+}
+
+.math-feedback.correct { color: #16836e; }
+.math-feedback.incorrect { color: #d34e61; }
+
+.next-button,
+.home-button {
+  margin: 14px 6px 0;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #6557d7;
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.home-button {
+  background: transparent;
+  color: #6557d7;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.start-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(101, 87, 215, 0.25);
+}
+
+.board-heading {
+  margin-bottom: 34px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #79758f;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+}
+
+h1 span {
+  color: #8073dd;
+}
+
+.description {
+  margin: 10px 0 0;
+  color: #77768b;
+  font-size: 1rem;
+}
+
+.number-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.number-tile {
+  min-height: 130px;
+  overflow: hidden;
+  border: 1px solid rgba(40, 40, 70, 0.06);
+  border-radius: 22px;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.number-tile button {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-height: 130px;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.number-tile button:not(:disabled):hover {
+  transform: translateY(-5px) rotate(-1deg);
+  box-shadow: 0 14px 26px rgba(40, 40, 70, 0.12);
+}
+
+.number-tile button:disabled {
+  cursor: not-allowed;
+  opacity: 0.42;
+}
+
+.number-tile button:focus-visible,
+.reset-button:focus-visible {
+  outline: 3px solid #302b52;
+  outline-offset: 3px;
+}
+
+.start-button:focus-visible {
+  outline: 3px solid #302b52;
+  outline-offset: 3px;
+}
+
+.number-tile span {
+  font-family: "Nunito", sans-serif;
+  font-size: clamp(2.7rem, 7vw, 4rem);
+  font-weight: 900;
+  line-height: 1;
+}
+
+.color-one { color: #e34d62; background: #fff0f1; }
+.color-two { color: #dc8a16; background: #fff5df; }
+.color-three { color: #73a923; background: #f2f9e5; }
+.color-four { color: #169b83; background: #e6f8f3; }
+.color-five { color: #3284d3; background: #eaf4ff; }
+.color-six { color: #6557d7; background: #efedff; }
+.color-seven { color: #a149bc; background: #f8eefe; }
+.color-eight { color: #dc638e; background: #fff0f5; }
+
+.status {
+  min-height: 1.5em;
+  margin: 24px 0 0;
+  color: #77768b;
+  font-weight: 600;
+  text-align: center;
+}
+
+.reset-button {
+  display: block;
+  margin: 12px auto 0;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #6557d7;
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 540px) {
+  .number-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .number-tile {
+    min-height: 112px;
+    border-radius: 18px;
+  }
+
+  .number-tile button {
+    min-height: 112px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .number-tile {
+    transition: none;
+  }
+}

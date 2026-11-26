@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Colorful Numbers</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="login-screen" id="login-screen" aria-labelledby="login-title">
+      <p class="eyebrow">A little number garden</p>
+      <h1 id="login-title">Welcome back</h1>
+      <p class="description">Sign in to start learning and playing.</p>
+      <form class="login-form" id="login-form">
+        <label for="login-email">Email</label>
+        <input id="login-email" name="email" type="email" placeholder="you@example.com" autocomplete="username" required />
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required />
+        <button class="start-button" id="login-submit" type="submit">Sign in</button>
+      </form>
+      <p class="login-note" id="login-feedback" aria-live="polite"></p>
+      <p class="login-switch" id="login-switch">New here? <button type="button" id="show-register">Create an account</button></p>
+    </main>
+
+    <main class="welcome-screen" id="welcome-screen" aria-labelledby="welcome-title" hidden>
+      <p class="eyebrow">A little number garden</p>
+      <h1 id="welcome-title">Ready to play?</h1>
+      <p class="description">Choose an activity to get started.</p>
+      <div class="activity-choices">
+        <button class="start-button" id="start-button" type="button">Count 1 to 8</button>
+        <button class="start-button math-choice" data-activity="addition" type="button">Addition +</button>
+        <button class="start-button math-choice" data-activity="subtraction" type="button">Subtraction −</button>
+      </div>
+      <div class="account-bar">
+        <span id="signed-in-as"></span>
+        <button class="home-button" id="sign-out" type="button">Sign out</button>
+      </div>
+    </main>
+
+    <main class="number-board" id="number-board" aria-labelledby="page-title" hidden>
+      <header class="board-heading">
+        <p class="eyebrow">A little number garden</p>
+        <h1 id="page-title">Numbers <span>1 to 8</span></h1>
+        <p class="description">Eight numbers, each with its own color.</p>
+      </header>
+
+      <ol class="number-grid" aria-label="Numbers one through eight">
+        <li class="number-tile color-one"><button type="button" aria-label="Press number 1"><span>1</span></button></li>
+        <li class="number-tile color-two"><button type="button" aria-label="Press number 2" disabled><span>2</span></button></li>
+        <li class="number-tile color-three"><button type="button" aria-label="Press number 3" disabled><span>3</span></button></li>
+        <li class="number-tile color-four"><button type="button" aria-label="Press number 4" disabled><span>4</span></button></li>
+        <li class="number-tile color-five"><button type="button" aria-label="Press number 5" disabled><span>5</span></button></li>
+        <li class="number-tile color-six"><button type="button" aria-label="Press number 6" disabled><span>6</span></button></li>
+        <li class="number-tile color-seven"><button type="button" aria-label="Press number 7" disabled><span>7</span></button></li>
+        <li class="number-tile color-eight"><button type="button" aria-label="Press number 8" disabled><span>8</span></button></li>
+      </ol>
+      <p class="status" id="status" aria-live="polite">Press 1 to begin!</p>
+      <button class="reset-button" id="reset" type="button" hidden>Play again</button>
+      <button class="home-button" id="numbers-home" type="button">Back to activities</button>
+    </main>
+
+    <main class="math-board" id="math-board" aria-labelledby="math-title" hidden>
+      <p class="eyebrow">A little number garden</p>
+      <h1 id="math-title">Addition</h1>
+      <p class="description">Solve the problem, then try another one.</p>
+      <section class="math-card" aria-label="Math question">
+        <p class="math-question" id="math-question" aria-live="polite">2 + 3 = ?</p>
+        <form id="answer-form">
+          <label class="sr-only" for="answer">Your answer</label>
+          <input id="answer" name="answer" type="number" inputmode="numeric" required autocomplete="off" />
+          <button class="start-button" type="submit">Check answer</button>
+        </form>
+        <p class="math-feedback" id="math-feedback" aria-live="polite"></p>
+        <button class="next-button" id="next-question" type="button" hidden>Next question</button>
+      </section>
+      <button class="home-button" id="math-home" type="button">Back to activities</button>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
